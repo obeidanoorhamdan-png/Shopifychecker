@@ -834,7 +834,7 @@ async def send_final_results(user_id, results):
 Hɪᴛs:
 {hits_text}
 
-💡 Mᴀᴅᴇ ʙʏ @Poriot_ke"""
+💡 Mᴀᴅᴇ ʙʏ @VT_TS"""
 
     buttons = []
     if results['charged']:
@@ -1304,7 +1304,7 @@ async def start(event):
 <code>/cc</code> · <code>/chk</code> · <code>/redeem</code>
 ━━━━━━━━━━━━━━━━━
 One day I will be the best 
-💡 Bᴏᴛ Dᴇᴠ @Poriot_ke
+💡 Bᴏᴛ Dᴇᴠ @VT_TS
  Vᴇʀsɪᴏɴ -» 4.0 🚀
 ━━━━━━━━━━━━━━━━━"""
     
@@ -1405,7 +1405,7 @@ async def main_menu_callback(event):
 <code>/cc</code> · <code>/chk</code> · <code>/redeem</code>
 ━━━━━━━━━━━━━━━━━
 One day I will be the best 
-💡 Bᴏᴛ Dᴇᴠ @Poriot_ke
+💡 Bᴏᴛ Dᴇᴠ @VT_TS
  Vᴇʀsɪᴏɴ -» 4.0 🚀
 ━━━━━━━━━━━━━━━━━"""
     
@@ -1594,7 +1594,7 @@ async def single_cc_check(event):
 🏦 Bᴀɴᴋ {bank}
 🥰 Cᴏᴜɴᴛʀʏ {country} {flag}
 
-💡 Mᴀᴅᴇ ʙʏ @Poriot_ke"""
+💡 Mᴀᴅᴇ ʙʏ @VT_TS"""
         if 'Charged' in status_header or 'APPROVED' in status_header:
             await send_hit_to_channel(result['card'], result['status'], result['message'], result.get('gateway', 'Unknown'), result.get('price', '-'))
         await status_msg.edit(premium_emoji(final_resp), parse_mode='html')
@@ -3166,7 +3166,7 @@ async def bin_lookup(event):
 💡  Cᴏᴜɴᴛʀʏ: {country} {flag}
 💵  Pʀᴇᴘᴀɪᴅ: {prepaid_text}
 
-💡 Mᴀᴅᴇ ʙʏ @Poriot_ke"""
+💡 Mᴀᴅᴇ ʙʏ @VT_TS"""
                 
                 await status_msg.edit(premium_emoji(result), parse_mode='html')
                 
@@ -3259,7 +3259,7 @@ Exᴀᴍᴘʟᴇs:
 🏦 {bank or '─'}
 {flag} {country or '─'}
 ∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼
-💡 @Poriot_ke"""
+💡 @VT_TS"""
             
             await bot.send_file(
                 user_id,
@@ -3293,7 +3293,7 @@ Exᴀᴍᴘʟᴇs:
 🏦 {bank or '─'}
 {flag} {country or '─'}
 ∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼
-💡 @Poriot_ke"""
+💡 @VT_TS"""
         
         await status_msg.edit(premium_emoji(result), parse_mode='html')
         
@@ -3400,7 +3400,7 @@ Exᴀᴍᴘʟᴇs:
 
 {details}
 ∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼
-💡 @Poriot_ke"""
+💡 @VT_TS"""
         
         await status_msg.edit(premium_emoji(result), parse_mode='html')
         
@@ -3494,7 +3494,7 @@ Exᴀᴍᴘʟᴇs:
 📊 <b>GʀᴀᴘʜQL:</b> {graphql}
 📈 <b>Aɴᴀʟʏᴛɪᴄs:</b> {analytics_str}
 ∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼
-💡 Mᴀᴅᴇ ʙʏ @Poriot_ke"""
+💡 Mᴀᴅᴇ ʙʏ @VT_TS"""
         
         await status_msg.edit(premium_emoji(result), parse_mode='html')
         
@@ -3817,7 +3817,7 @@ Exᴀᴍᴘʟᴇs:
 ⏱️ <b>Tɪᴍᴇᴢᴏɴᴇ</b> ↯ <code>{timezone}</code>
 🔄 <b>Aɴʏᴄᴀsᴛ</b> ↯ {'✅ Yᴇs' if anycast else '❌ Nᴏ'}
 ∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼∼
-💡 Mᴀᴅᴇ ʙʏ @Poriot_ke"""
+💡 Mᴀᴅᴇ ʙʏ @VT_TS"""
                 
                 await status_msg.edit(premium_emoji(result), parse_mode='html')
                 
